@@ -1,0 +1,13 @@
+# dependencies
+node_modules
+
+# next build output
+.next
+out
+
+# git
+.git
+.gitignore
+
+# env files
+.env*
